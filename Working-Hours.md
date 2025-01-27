@@ -9,7 +9,9 @@ The instructions mentioned this:
 
 > Good luck and enjoy!
 
-This is where I'll keep track of my working hours:
+This is where I'll keep track of my working hours, the rest of you can do the same:
+
+[Akseli's working hours](https://github.com/akskettu-hub/NLP_App_Group_TALL/wiki/Akseli's-working-hours)
 
 
 
