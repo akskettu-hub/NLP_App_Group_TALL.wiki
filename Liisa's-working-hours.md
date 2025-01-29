@@ -1,0 +1,2 @@
+## Wednesday 29/01/25
+45 minutes. Going through the material and the unresolved issues related to this week's homework just to notice that basically everything is already done. Marking issues as closed. 
