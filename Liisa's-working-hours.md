@@ -4,4 +4,5 @@
 Marking issues as closed. 
 
 ## Sunday 2025/02/02
-Start: 14:23
+Hours spent: 3-4. Revising the course material and studying the last version of the search engine code. Closing and opening issues. Trying to complete some tasks. Also having some GitHub issues due to the change of computer.
+
