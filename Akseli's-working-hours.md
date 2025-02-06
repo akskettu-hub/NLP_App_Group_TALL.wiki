@@ -5,6 +5,10 @@ Brief note on what you worked on: completed issue #10, individual housekeeping l
 ## 30.1.
 Number of hours: 4
 what you worked on: reorganised and cleaned code. got wiki files working. Created and reorganised issues. Got code in working state.
+# Week 3
 ## 3.2. 
 Organised code in general, removed global variables to inside functions, integrated and tested tf-idf functions and got their print to partially work. General project management.
 Number of hours: 4
+## 6.2.
+General organising, fixed tf-id print function, implemented mode select so that all functionality are available, worked on wildcard search, tested stemming and exact match function.
+Number of hours: 3
