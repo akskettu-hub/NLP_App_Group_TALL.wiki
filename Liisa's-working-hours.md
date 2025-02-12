@@ -17,4 +17,8 @@ Working on:
 - Spent my time mostly trying to make the code run without running into error messages. In vain. 
 - I would probably need some "for dummies" instructions to get wind of everything. 
   
-
+Mon Feb 10 21:57:16 EET 2025
+- Now I got it. :-)
+ 
+# Wednesday
+Wed Feb 12 20:27:54 EET 2025
