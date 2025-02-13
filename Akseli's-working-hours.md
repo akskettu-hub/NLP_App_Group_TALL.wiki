@@ -12,6 +12,7 @@ Number of hours: 4
 ## 6.2.
 General organising, fixed tf-id print function, implemented mode select so that all functionality are available, worked on wildcard search, tested stemming and exact match function.
 Number of hours: 3
+# Week 4
 ## 10.2.
 Worked on scraping for final project. Code now scrapes data in a single document. Needs wrangling.
 Number of hours: 4
