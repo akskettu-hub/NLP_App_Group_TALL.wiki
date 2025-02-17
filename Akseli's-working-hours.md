@@ -19,3 +19,7 @@ Number of hours: 4
 ## 13.2.
 Worked on "crawler" for scraping: finds links to every year, finds link to every page for each year, finds links to judgement on every page.
 Number of hours: 3
+# Week 5
+## 17.2.
+Worked on building database and scraping data for it. Still needs a little tweaking but sample database now in place.
+Number of hours: 3
