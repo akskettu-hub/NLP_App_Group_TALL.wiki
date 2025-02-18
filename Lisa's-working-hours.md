@@ -8,3 +8,28 @@
 
 ## Thursday 30.01.
 1 hour (creating new issue #19 for cleaning up homework code, created new file and transferred homework code to there, tried to understand what's going on in the code :) )
+
+# Week 3
+
+## Wednesday 05.02.
+2 hours (catching up with what I missed in class)
+
+## Thursday 06.02.
+2 hours (working on stemming and exact match search for homework)
+
+# Week 4
+
+## Friday 07.02.
+1.5 hours (creating UI with flask incl. css and html for homework)
+
+## Thursday 13.02.
+1 hour (refined css)
+
+## Friday 14.02.
+1.5 hour (worked on implementing search options into flask app, only partially succesful)
+
+# Week 5
+
+## Tuesday 18.02
+2 hours (creating UI with flask incl. css and html for final project)
+
