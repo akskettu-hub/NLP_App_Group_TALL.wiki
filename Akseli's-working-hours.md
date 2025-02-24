@@ -23,3 +23,10 @@ Number of hours: 3
 ## 17.2.
 Worked on building database and scraping data for it. Still needs a little tweaking but sample database now in place.
 Number of hours: 3
+## 18.2.
+Worked on tidying up database. Made little progress on translating titles, but improved little bits and pieces.
+Number of hours: 2
+# Week 6
+## 24.2.
+Worked on building database, trying to get it to final form. Improved scraping so that it adds links that have been added since database was last updated. Improved scraping and database layout. Still needs work though.
+Number of hours: 4.5
