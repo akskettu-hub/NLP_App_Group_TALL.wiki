@@ -30,3 +30,6 @@ Number of hours: 2
 ## 24.2.
 Worked on building database, trying to get it to final form. Improved scraping so that it adds links that have been added since database was last updated. Improved scraping and database layout. Still needs work though.
 Number of hours: 4.5
+## 24.2.
+Got database to the point it needs to be for demonstration. Cleaned up data to the extent that was sensible. Expanded database to 10 years of judgements. Still room for improvement, but can't really change anything without getting in other people's way.
+Number of hours: 3
