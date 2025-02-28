@@ -30,6 +30,26 @@
 
 # Week 5
 
-## Tuesday 18.02
+## Tuesday 18.02.
 2 hours (creating UI with flask incl. css and html for final project)
+
+## Thursday 20.02.
+2 hours (connected flask with search files, cleaned some code)
+
+## Friday 21.02.
+1.5 hours (worked on connecting search files with flask)
+
+# Week 6
+
+## Tuesday 25.02.
+4 hours (trying to connect new search files with flask and create an external document loader file. attempt failed :P )
+
+## Wednesday 26.02.
+1.5 hours (starting new approach to what i tried yesterday)
+
+## Thursday 27.02.
+3.5 hours (connecting search files with flask, working on ui, getting everything ready for presentation)
+
+## Friday 28.02.
+1 hour (tweaking and playing around with css)
 
