@@ -33,3 +33,7 @@ Number of hours: 4.5
 ## 24.2.
 Got database to the point it needs to be for demonstration. Cleaned up data to the extent that was sensible. Expanded database to 10 years of judgements. Still room for improvement, but can't really change anything without getting in other people's way.
 Number of hours: 3
+# Week 7
+## 1.3.
+Finalised database. Wrote documentation for database. Wrote document loader, which is in charge of handling documents in application. Updated documentloader to store embeddings, and to store docs in dict from for easier access. updated Neural search to work from stored embeddings, making it significantly faster. Made new implementation of neural search work in routes.py.
+number of hours: 8
