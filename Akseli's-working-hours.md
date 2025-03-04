@@ -37,6 +37,6 @@ Number of hours: 3
 ## 1.3.
 Finalised database. Wrote documentation for database. Wrote document loader, which is in charge of handling documents in application. Updated documentloader to store embeddings, and to store docs in dict from for easier access. updated Neural search to work from stored embeddings, making it significantly faster. Made new implementation of neural search work in routes.py.
 number of hours: 8
-## 1.3.
+## 4.3.
 Made tf-idf work with the new document loader. Fixed a bug in document loader. Wrote documentation for document loader
 number of hours: 4
