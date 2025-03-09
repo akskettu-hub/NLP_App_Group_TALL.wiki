@@ -40,3 +40,6 @@ number of hours: 8
 ## 4.3.
 Made tf-idf work with the new document loader. Fixed a bug in document loader. Wrote documentation for document loader
 number of hours: 4
+## 9.3.
+Fixed bug in boolean search, which caused search results to all show N/A. Added better file path handling. General tidying up. Tested running programme on Ubuntu, according to instructions. Small improvements and minor bug fixes here and there. 
+number of hours: 4
